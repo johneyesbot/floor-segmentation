@@ -1,0 +1,11 @@
+[project]
+name = "floor-segmentation"
+version = "0.1.0"
+description = "Floor segmentation for robot navigation"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ultralytics",
+    "opencv-python",
+    "numpy",
+]
